@@ -1,0 +1,240 @@
+/* ======================================================= */
+/* 1. CONFIGURAÇÃO GERAL E VARIÁVEIS CSS */
+/* ======================================================= */
+:root {
+    /* Mude estas 4 variáveis para alterar as cores de todo o site! */
+    --cor-primaria: #DC3545;   /* Vermelho da Alita Play */
+    --cor-secundaria: #212529; /* Preto */
+    --cor-texto: #343a40;
+    --cor-fundo: #f8f9fa;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+/* Aplicação das Cores */
+.cor-principal { color: var(--cor-primaria); }
+.bg-principal { background-color: var(--cor-primaria); color: #fff; }
+
+
+/* ======================================================= */
+/* 2. CABEÇALHO E NAVEGAÇÃO */
+/* ======================================================= */
+header {
+    background: var(--cor-secundaria);
+    color: #fff;
+    padding: 1.5em 0;
+    text-align: center;
+    border-bottom: 5px solid var(--cor-primaria);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2em;
+}
+
+header h1 span {
+    color: var(--cor-primaria);
+}
+
+nav ul {
+    padding: 0;
+    list-style: none;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s; /* ANIMAÇÃO */
+}
+
+nav ul li a:hover {
+    color: var(--cor-primaria);
+}
+
+/* ======================================================= */
+/* 3. SEÇÕES E BOTÕES */
+/* ======================================================= */
+section {
+    padding: 40px 0;
+    margin-bottom: 30px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: box-shadow 0.3s; /* ANIMAÇÃO */
+}
+
+section:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+h2 {
+    color: var(--cor-secundaria);
+    margin-bottom: 30px;
+    font-size: 2em;
+    border-bottom: 2px solid var(--cor-primaria);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: var(--cor-primaria);
+    color: #fff;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background 0.3s, transform 0.2s; /* ANIMAÇÃO */
+}
+
+.btn-primary:hover {
+    background: #c82333;
+    transform: translateY(-2px);
+}
+
+/* ======================================================= */
+/* 4. TABELA DE PLANOS (GRIDS) */
+/* ======================================================= */
+.planos-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    margin-top: 20px;
+    flex-wrap: wrap; /* Para responsividade básica */
+}
+
+.plano-card {
+    flex: 1;
+    min-width: 280px;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.4s, box-shadow 0.4s; /* ANIMAÇÃO */
+}
+
+.plano-card:hover {
+    transform: scale(1.05); /* Efeito de Zoom */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.plano-destaque {
+    border: 3px solid var(--cor-primaria) !important;
+    background-color: #fff5f5; /* Fundo levemente vermelho */
+}
+
+.plano-card h3 {
+    font-size: 1.8em;
+    color: var(--cor-primaria);
+}
+
+.plano-card ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    margin-top: 20px;
+}
+
+.plano-card ul li {
+    padding: 8px 0;
+    border-bottom: 1px dashed #eee;
+}
+
+/* ======================================================= */
+/* 5. FORMULÁRIO */
+/* ======================================================= */
+form {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #f9f9f9;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    text-align: left;
+}
+
+input[type="submit"] {
+    background: var(--cor-secundaria);
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+input[type="submit"]:hover {
+    background: var(--cor-primaria);
+}
+
+/* ======================================================= */
+/* 6. WHATSAPP FLUTUANTE */
+/* ======================================================= */
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 40px;
+    right: 40px;
+    background-color: #25d366; /* Verde do WhatsApp */
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    line-height: 60px;
+    z-index: 100;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s; /* ANIMAÇÃO */
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+.whatsapp-float span {
+    font-weight: bold; 
+    font-size: 0.8em; 
+    line-height: 60px;
+}
+
+
+/* ======================================================= */
+/* 7. RODAPÉ */
+/* ======================================================= */
+footer {
+    background: var(--cor-secundaria);
+    color: #ccc;
+    text-align: center;
+    padding: 1.5em 0;
+    margin-top: 30px;
+    border-top: 3px solid var(--cor-primaria);
+}
+
+footer a {
+    color: var(--cor-primaria);
+    text-decoration: none;
+}
